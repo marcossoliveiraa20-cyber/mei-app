@@ -16,7 +16,7 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: npm install
-      - run: npm install @capacitor/core @capacitor/android @capacitor/local-notifications && npm install -D @capacitor/cli
+            - run: npm install @capacitor/core@7 @capacitor/android@7 @capacitor/local-notifications@7 && npm install -D @capacitor/cli@7
       - run: npm run build
       - run: '[ -d android ] || npx cap add android'
       - run: npx cap sync android
